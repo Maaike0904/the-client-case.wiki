@@ -11,6 +11,8 @@ Nadat ik de foto's goed had geplaatst met het plusje (zoals in mijn Figma schets
 Het plusje had ik nog toegevoegd als image. Dit is natuurlijk niet ideaal als je het ook nog klikbaar wilt maken. Deze heb ik later veranderd naar een button met een hover. Hierdoor kreeg je al veel meer "gevoel" in een website. De button heb ik ook netjes naast de images gezet. 
 <img width="1431" alt="Schermafbeelding 2022-10-12 om 20 44 05" src="https://user-images.githubusercontent.com/112861144/195442679-299eadb8-2c4c-4c14-a723-6783f614f53f.png">
 
-Hierna ben ik verder gegaan met de pagina voor het aanmaken van een account voor je mini. 
+Hierna ben ik verder gegaan met de pagina voor het aanmaken van een account voor je mini. Daar hoort de volgende schets bij:
+<img width="712" alt="Schermafbeelding 2022-09-29 om 14 30 00" src="https://user-images.githubusercontent.com/112861144/195442905-fa799803-a93f-4a2f-9e34-755088dd217e.png">
 
+Deze schets ben ik zo goed mogelijk na gaan maken. Hier heb ik dus de code van de index.html gekopieerd en geplakt. Daar heb ik de images en de plus een andere grootte en plaats gegeven. De button heeft ook een andere kleur gekregen zodat het duidelijk is dat die in een "actieve" staat is. Daar heb ik verder een invulformulier naast gemaakt.
 
