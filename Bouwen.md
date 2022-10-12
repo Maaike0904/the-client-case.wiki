@@ -4,3 +4,13 @@ De hi-fi schetsen die ik heb opgemaakt in Figma heb ik nog verdeeld in verschill
 We begonnen met bouwen vanaf 0. Ik heb desktop-first gemaakt, en ik ben begonnen bij het logo en de menu. Al snel kwam ik erachter dat ik de indeling die ik had getekend in Figma beter in 2 kolommen en 1 rij kon houden. Hier ben ik dus ook mee verder gegaan. Al snel ontstond er een basis van mijn eerste pagina:
 <img width="1440" alt="Schermafbeelding 2022-10-04 om 17 31 44" src="https://user-images.githubusercontent.com/112861144/195441740-bba189f7-5a35-443c-95a4-437da7aae724.png">
 
+Nadat ik de foto's goed had geplaatst met het plusje (zoals in mijn Figma schets), vond ik het toch erg simpel en saai. Ik heb er daarna dus voor gekozen om mijn menu aan te passen aangezien ik dacht dat daar het probleem zat.
+
+<img width="1431" alt="Schermafbeelding 2022-10-12 om 14 06 19" src="https://user-images.githubusercontent.com/112861144/195442362-1cbee506-e258-49db-babb-54f43300e968.png">
+
+Het plusje had ik nog toegevoegd als image. Dit is natuurlijk niet ideaal als je het ook nog klikbaar wilt maken. Deze heb ik later veranderd naar een button met een hover. Hierdoor kreeg je al veel meer "gevoel" in een website. De button heb ik ook netjes naast de images gezet. 
+<img width="1431" alt="Schermafbeelding 2022-10-12 om 20 44 05" src="https://user-images.githubusercontent.com/112861144/195442679-299eadb8-2c4c-4c14-a723-6783f614f53f.png">
+
+Hierna ben ik verder gegaan met de pagina voor het aanmaken van een account voor je mini. 
+
+
