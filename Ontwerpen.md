@@ -1,10 +1,10 @@
-De opdrachtgever heeft een eigen Brandbook waar we uiteraard rekening mee moesten houden. Binnen deze gegevens en de voorbeelden die al bestonden heb ik nieuwe lo-fi schetsen gemaakt. Ze hadden zelf al wat dingen uitgedacht. Hier ben ik op verder gegaan en gedacht ik hoe ik de stijl kon doorvoeren.
+De opdrachtgever had zelf al wat dingen uitgedacht. Hier ben ik op verder gegaan en gedacht ik hoe ik dit tot een geheel kon brengen.
 <br><img width="315" alt="Schermafbeelding 2022-10-13 om 11 41 06" src="https://user-images.githubusercontent.com/112861144/195562956-6caf46e6-6fae-42dd-87f1-cfd2da1e89bb.png">
 <img width="485" alt="Schermafbeelding 2022-10-13 om 11 41 16" src="https://user-images.githubusercontent.com/112861144/195562962-5168b142-2574-4508-83d5-2e3af6b9f5f8.png">
 <img width="535" alt="Schermafbeelding 2022-10-13 om 11 41 24" src="https://user-images.githubusercontent.com/112861144/195562969-6d35644e-5102-404f-87f2-12d1bd5ceb44.png">
 <img width="929" alt="Schermafbeelding 2022-10-13 om 11 41 36" src="https://user-images.githubusercontent.com/112861144/195562981-66ad97d2-e513-4dca-b5aa-620a0a59fd32.png">
 
-Binnen de stijl heb ik gespeeld met de plaatsing en vormen van de elementen.
+De opdrachtgever heeft een eigen Brandbook waar we uiteraard rekening mee moesten houden. Binnen deze gegevens en de voorbeelden die al bestonden heb ik nieuwe lo-fi schetsen gemaakt. Binnen de stijl heb ik gespeeld met de plaatsing en vormen van de elementen.
 
 ![WhatsApp Image 2022-10-13 at 10 40 49](https://user-images.githubusercontent.com/112861144/195548215-419ad57a-5689-4814-8418-5fb59f3b7805.jpeg)
 <br>_-Lo-fi schetsen_
