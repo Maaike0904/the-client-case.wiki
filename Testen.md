@@ -6,5 +6,16 @@ Mijn homepage op mobiel:
 De pagina voor het aanmaken van een Mini op mobiel:
 <br><img width="349" alt="Schermafbeelding 2022-10-13 om 11 07 43" src="https://user-images.githubusercontent.com/112861144/195554549-b1dfd171-e062-4da3-80a8-a1de63f8ce7f.png">
 
-Ik heb dus wel geleerd dat het makkelijker is als je Mobile-first gaat bouwen. Deze is makkelijker om te zetten naar desktop dan andersom.
-De website werkt op andere desktops wel goed. Dit is wel goed gegaan, omdat ik me daar meer op heb gefocust.
+De homepage op de iPad Air staand:
+<br><img width="171" alt="Schermafbeelding 2022-10-13 om 11 14 46" src="https://user-images.githubusercontent.com/112861144/195556284-52305fb6-2412-4e52-852e-f5d3fb12b725.png">
+
+De homepage op de iPad Air liggend:
+<br><img width="879" alt="Schermafbeelding 2022-10-13 om 11 14 32" src="https://user-images.githubusercontent.com/112861144/195556358-27bda0a2-bd11-42f3-9db4-76dbd8f19800.png">
+
+De pagina voor het aanmaken van een Mini op de iPad Air staand:
+<br><img width="409" alt="Schermafbeelding 2022-10-13 om 11 15 25" src="https://user-images.githubusercontent.com/112861144/195556570-8500d848-fa5a-4d35-b187-a5f416e3a4a1.png">
+
+De pagina voor het aanmaken van een Mini op de iPad Air liggend:
+<br><img width="880" alt="Schermafbeelding 2022-10-13 om 11 15 14" src="https://user-images.githubusercontent.com/112861144/195556693-4793e222-8a61-4df2-b017-2257fb8227fd.png">
+
+Ik heb dus wel geleerd dat het makkelijker is als je Mobile-first gaat bouwen. Deze is makkelijker om te zetten naar desktop en iPad dan andersom. De website werkt op andere desktops wel goed. Dit is wel goed gegaan, omdat ik me daar meer op heb gefocust.
