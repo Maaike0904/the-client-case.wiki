@@ -7,7 +7,8 @@ De pagina voor het aanmaken van een Mini op mobiel:
 <br><img width="349" alt="Schermafbeelding 2022-10-13 om 11 07 43" src="https://user-images.githubusercontent.com/112861144/195554549-b1dfd171-e062-4da3-80a8-a1de63f8ce7f.png">
 
 De homepage op de iPad Air staand:
-<br><img width="171" alt="Schermafbeelding 2022-10-13 om 11 14 46" src="https://user-images.githubusercontent.com/112861144/195556284-52305fb6-2412-4e52-852e-f5d3fb12b725.png">
+<br><img width="408" alt="Schermafbeelding 2022-10-13 om 11 14 56" src="https://user-images.githubusercontent.com/112861144/195557006-5f922f41-5dbf-4f73-94f9-86ddf1ba270b.png">
+
 
 De homepage op de iPad Air liggend:
 <br><img width="879" alt="Schermafbeelding 2022-10-13 om 11 14 32" src="https://user-images.githubusercontent.com/112861144/195556358-27bda0a2-bd11-42f3-9db4-76dbd8f19800.png">
