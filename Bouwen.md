@@ -24,4 +24,6 @@ In de code had ik een button gemaakt, maar die zag ik niet. Daar heb ik dus aan 
 Ik vond het ook wel belangrijk dat ze op diezelfde pagina een foto van hun Mini kunnen toevoegen. Dit heb ik er dus daarna bij gemaakt.
 <img width="1431" alt="Schermafbeelding 2022-10-12 om 20 44 13" src="https://user-images.githubusercontent.com/112861144/195551446-2cade54a-58da-4e10-b0bd-5733d7413351.png">
 
+Hierna heb ik een paar query's toegevoegd voor responsive versie op mobiel. Dit werkt alleen nog niet goed.
+
 
