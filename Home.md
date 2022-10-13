@@ -1,17 +1,6 @@
-* Je past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
-* Je realiseert een oplossing voor een opdrachtgever
-* Je draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback
-* Je analyseert een vraag en volgt de aangeboden oplossingsrichting
-* Je schetst om gedachten en processen te verkennen
+Mijn opdrachtgever is Vini-Mini.
 
-Deze opdracht is done als:
+Dit was hun User story:
+Als ouder wil ik bij het openen van Mijn Vini Mini persoonlijk advies behorende bij de betreffende dag kunnen lezen, zodat de kans op een allergische reactie bij mijn kind kleiner wordt.
 
-*  Je hebt gewerkt volgens de verschillende fases van de development-lifecycle
-*  Je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
-*  de website staat op Github en heeft een live url
-
-Deeltaak Layout in CSS:
--
-
-Deeltaak code inventions:
--
+Hier heb ik aan gewerkt.
