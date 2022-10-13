@@ -14,5 +14,6 @@ Het plusje had ik nog toegevoegd als image. Dit is natuurlijk niet ideaal als je
 Hierna ben ik verder gegaan met de pagina voor het aanmaken van een account voor je mini. Daar hoort de volgende schets bij:
 <img width="712" alt="Schermafbeelding 2022-09-29 om 14 30 00" src="https://user-images.githubusercontent.com/112861144/195442905-fa799803-a93f-4a2f-9e34-755088dd217e.png">
 
-Deze schets ben ik zo goed mogelijk na gaan maken. Hier heb ik dus de code van de index.html gekopieerd en geplakt. Daar heb ik de images en de plus een andere grootte en plaats gegeven. De button heeft ook een andere kleur gekregen zodat het duidelijk is dat die in een "actieve" staat is. Daar heb ik verder een invulformulier naast gemaakt.
+Deze schets ben ik zo goed mogelijk na gaan maken. Hier heb ik dus de code van de index.html gekopieerd en geplakt. Daar heb ik de images en de plus een andere grootte en plaats gegeven. De button heeft ook een andere kleur gekregen zodat het duidelijk is dat die in een "actieve" staat is. Daar heb ik verder een invulformulier naast gemaakt. 
 
+<img width="1425" alt="Schermafbeelding 2022-10-12 om 14 05 59" src="https://user-images.githubusercontent.com/112861144/195443424-0e196ffa-be50-4052-9f18-a3039bf80c37.png">
