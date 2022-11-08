@@ -11,3 +11,4 @@ Hier heb ik aan gewerkt.
 * [Bouwen](https://github.com/Maaike0904/the-client-case/wiki/Bouwen) 🏗️ 
 * [Integreren](https://github.com/Maaike0904/the-client-case/wiki/Integreren) 🖊️ 
 * [Testen](https://github.com/Maaike0904/the-client-case/wiki/Testen) 🧪 
+* [Talk Visilis van Gemert](https://github.com/Maaike0904/the-client-case/wiki/Talk-Visilis-van-Gemert) 🗣️ 
