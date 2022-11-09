@@ -20,3 +20,5 @@ De pagina voor het aanmaken van een Mini op de iPad Air liggend:
 <br><img width="880" alt="Schermafbeelding 2022-10-13 om 11 15 14" src="https://user-images.githubusercontent.com/112861144/195556693-4793e222-8a61-4df2-b017-2257fb8227fd.png">
 
 Ik heb dus wel geleerd dat het makkelijker is als je Mobile-first gaat bouwen. Deze is makkelijker om te zetten naar desktop en iPad dan andersom. De website werkt op andere desktops wel goed. Dit is wel goed gegaan, omdat ik me daar meer op heb gefocust.
+
+Ga door naar de ✨[talk](https://github.com/Maaike0904/the-client-case/wiki/Talk-van-visilis)✨ van Visilis 
