@@ -21,4 +21,5 @@ Daarna heb ik daar hi-fi schetsen bij gemaakt in Figma.
 <img width="712" alt="Schermafbeelding 2022-09-29 om 14 30 00" src="https://user-images.githubusercontent.com/112861144/193031666-d6adbcd9-6363-4172-b8a7-54e527bc2a41.png">
 <br>-Hi-fi schetsen voor het aanmaken van een mini
 
+Ga gelijk door naar ✨[bouwen](https://github.com/Maaike0904/the-client-case/wiki/Bouwen)✨ 
 
