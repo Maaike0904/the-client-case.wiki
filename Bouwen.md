@@ -26,4 +26,4 @@ Ik vond het ook wel belangrijk dat ze op diezelfde pagina een foto van hun Mini 
 
 Hierna heb ik een paar query's toegevoegd voor responsive versie op mobiel. Dit werkt alleen nog niet goed.
 
-
+Ga gelijk door naar ✨[integreren](https://github.com/Maaike0904/the-client-case/wiki/Integreren)✨ 
